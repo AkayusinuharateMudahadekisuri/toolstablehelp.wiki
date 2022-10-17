@@ -1,11 +1,7 @@
 Fast Menu:
 ***
-|About
-***
-|Tools Option
-***
-||For Miniworld Creata
-***
-|Thank you
-***
-|How to use
+**|About**<br/>
+**|Tools Option**<br/>
+**||For Miniworld Creata**<br/>
+**|Thank you**<br/>
+**|How to use**<br/>
