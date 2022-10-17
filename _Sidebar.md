@@ -1,3 +1,4 @@
+Fast Menu
 ***
 |About
 |Tools Option
