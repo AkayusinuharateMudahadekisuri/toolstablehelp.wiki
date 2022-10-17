@@ -1,5 +1,6 @@
-Fast Menu
+Fast Menu:
 ***
+
 |About
 |Tools Option
 ||For Miniworld Creata
