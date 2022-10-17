@@ -3,7 +3,7 @@
 
 Make by :
 ***
-    Github Account : AkayusinuharateMuyahadekisuri(Owner)<br/>
+    Github Account : AkayusinuharateMuyahadekisuri(Owner)
                      quyennv1912                  (Contributor)
 
 With Code Language :
